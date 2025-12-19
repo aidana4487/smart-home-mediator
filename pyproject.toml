@@ -1,0 +1,14 @@
+[project]
+name = "smart-home-mediator"
+version = "1.0.0"
+description = "Smart home control system using the Mediator (Посредник) design pattern"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = []
+
+[project.optional-dependencies]
+dev = ["pytest>=8.0.0"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]
